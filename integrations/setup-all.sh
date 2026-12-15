@@ -18,8 +18,8 @@ echo "--- Codex ---"
 bash "$SCRIPT_DIR/codex/setup.sh"
 echo ""
 
-echo "--- Gemini CLI ---"
-bash "$SCRIPT_DIR/gemini-cli/setup.sh"
+echo "--- Antigravity CLI ---"
+bash "$SCRIPT_DIR/antigravity-cli/setup.sh"
 echo ""
 
 echo "======================================"

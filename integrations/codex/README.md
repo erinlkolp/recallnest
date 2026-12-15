@@ -42,7 +42,7 @@ Then copy [agents-md-snippet.md](agents-md-snippet.md) into `~/.codex/AGENTS.md`
 
 ## Shared Index
 
-Same LanceDB index as Claude Code and Gemini CLI — all three share memories.
+Same LanceDB index as Claude Code and Antigravity CLI — all three share memories.
 
 ## Verify
 
