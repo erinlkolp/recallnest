@@ -9,9 +9,8 @@ bun.lock
 # Screenshots & media (GitHub README only)
 assets/screenshots/
 assets/dashboard.png
+assets/timeline.png
 assets/knowledge-graph.png
-assets/recallnest-workbench.png
-assets/wechat-qr.jpg
 
 # Personal / development data
 daily-reflections/

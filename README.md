@@ -13,7 +13,7 @@ A local-first memory system backed by LanceDB that turns scattered conversation 
 [![Runtime](https://img.shields.io/badge/Runtime-Bun_|_Node.js_18+-f9f1e1?logo=bun)](https://bun.sh)
 [![LanceDB](https://img.shields.io/badge/LanceDB-Vector+FTS-orange)](https://lancedb.com)
 [![MCP](https://img.shields.io/badge/MCP-41_tools-blue)](https://modelcontextprotocol.io)
-[![Tests](https://img.shields.io/badge/Tests-1428_pass-brightgreen)](https://github.com/erinlkolp/recallnest)
+[![Tests](https://img.shields.io/badge/Tests-1737_pass-brightgreen)](https://github.com/erinlkolp/recallnest)
 [![CC Plugin](https://img.shields.io/badge/Claude_Code-Plugin-blueviolet)](https://github.com/erinlkolp/recallnest)
 
 **English** | [Roadmap](ROADMAP.md)
@@ -149,6 +149,11 @@ bun run src/cli.ts doctor
 <p align="center">
   <img src="assets/screenshots/ui-full.png" alt="RecallNest Search Workbench" width="800" />
   <br><em>Search Workbench — hybrid search with topic tag filtering, 4 retrieval profiles, Skills browser, and asset management.</em>
+</p>
+
+<p align="center">
+  <img src="assets/timeline.png" alt="RecallNest Memory Timeline" width="800" />
+  <br><em>Memory Timeline — multi-lane chronological view across session checkpoints, events, memories, and cases &amp; patterns.</em>
 </p>
 
 <p align="center">
